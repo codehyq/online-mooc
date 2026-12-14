@@ -1,0 +1,8 @@
+.refsPage{width:min(92%,800px);margin:40px auto;line-height:1.85}
+.refsPage article,.intro{background:#fff;padding:17px 22px;border:1px solid #dae8e4;border-radius:13px;margin:14px 0;scroll-margin-top:90px}
+.refsPage article:target,.follow{background:#e0f4ed;border-left:4px solid #078370}
+.refsPage a,.intro a,.cite a,.trainer #proof a{color:#00665e;text-underline-offset:4px}
+.refsPage article p,.intro p{margin:5px 0}.refsPage small,.cite{color:#536b77}
+.intro{font-size:15px;margin-top:0}.intro b{font-size:19px}.follow{padding:12px 16px}
+.cite{font-size:14px;margin-top:12px}.cite a{display:inline-block;padding:3px 7px;font-weight:bold}
+#mode,#pick{max-width:100%}.reader .review details .proof{margin-bottom:14px}.reader #p13 tr:not(:first-child) td:last-child{min-width:68px}
