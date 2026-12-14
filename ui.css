@@ -1,0 +1,56 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f5;color:#123442;font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif}
+.bar{background:#fff;box-shadow:0 1px 0 #15374a12;position:sticky;top:0;z-index:30}
+.bar>div,.wrap{width:min(1100px,92%);margin:auto}
+.bar>div,.brand,.links,.group{display:flex;align-items:center}
+.bar>div{justify-content:space-between;height:72px}
+.bar a,.wrap a{margin:0;text-decoration:none;color:inherit}
+.bar .brand{font-size:18px;letter-spacing:.5px;font-weight:700;gap:11px;color:#113746}
+.brand svg{width:34px;height:34px}
+.links{gap:30px;height:100%}
+.links a{display:grid;align-items:center;height:100%;font-size:15px;color:#47616a;border-bottom:3px solid transparent;padding-top:3px}
+.links a:hover,.links a[aria-current]{color:#067360;border-color:#06977c;font-weight:bold}
+.hero{background:#0b3444;position:relative;overflow:hidden;border-radius:22px;margin:40px 0 30px;padding:54px 5%;color:white;isolation:isolate}
+.hero svg{position:absolute;right:0;top:0;width:46%;height:100%;z-index:-1}
+.hero small,.eyebrow{letter-spacing:2px;font-weight:bold;color:#8de4c6;font-size:13px}
+.hero h1{font-size:clamp(32px,4vw,49px);line-height:1.25;letter-spacing:-1px;margin:20px 0 15px}
+.hero p{max-width:53%;font-size:17px;line-height:1.9;color:#c7dedf;margin:0 0 30px}
+.group{gap:17px;flex-wrap:wrap;font-size:15px}
+.wrap .go{background:#a4f3cf;color:#0b3840;padding:14px 22px;border-radius:9px;font-weight:bold}
+.go:hover{background:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.grid a{background:white;border:1px solid #dfe7e5;padding:26px;border-radius:16px;transition:.18s}
+.grid a:hover{border-color:#318478;transform:translateY(-3px)}
+.eyebrow{display:flex;align-items:center;justify-content:space-between;color:#007567}
+.grid h2{font-size:23px;margin:16px 0 8px}
+.grid p,.bottom{font-size:15px;line-height:1.8;color:#56707a;margin:0}
+.bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
+.bottom a{color:#00695c;font-weight:bold}
+.sheet{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;width:min(92%,210mm);margin:22px auto 14px;font-size:14px;color:#45616a}
+.sheet a,.sheet button,.sheet select{margin:0;color:#006d5f;background:white;border-radius:7px;border:1px solid #cbded9;padding:9px;font:inherit;cursor:pointer;text-decoration:none;max-width:100%}
+.sheet select{width:100%}
+.sheet .actions{display:flex;flex-wrap:wrap;gap:8px}
+@media screen{
+.lesson section{scroll-margin-top:88px;width:min(94%,210mm);height:auto;margin:14px auto 24px;border-radius:12px;padding:clamp(18px,4vw,48px);font-size:16px;line-height:1.82;overflow-wrap:anywhere}
+.lesson footer{position:static;margin-top:25px;gap:12px}
+.lesson h1,.lesson section.tighter h1{font-size:clamp(23px,3vw,31px);line-height:1.4}
+.lesson section h3,.lesson section.tighter h3{font-size:18px;margin-top:20px}
+.lesson table{font-size:14px;width:100%}
+.lesson pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.lesson section td{white-space:normal}
+.lesson .sheet{position:sticky;top:72px;background:#f3f6f5;z-index:10;padding:10px 0;margin:0 auto}
+.lesson section{scroll-margin-top:145px}
+.lesson .sheet select{width:min(56%,425px)}
+.cv main{max-width:96%;margin:0 auto 40px}
+.cv main:focus{outline:2px solid #7dbfb2}
+}
+@media(max-width:760px){
+.bar>div{height:60px}.bar .brand{font-size:15px;gap:6px}.brand svg{width:26px;height:26px}.links{gap:14px}.links a{font-size:14px}
+.hero{margin-top:22px;padding:32px 24px}.hero svg{display:none}.hero p{max-width:100%;font-size:16px}.grid{grid-template-columns:1fr;gap:12px}.grid a{padding:22px}
+.lesson .sheet{top:60px}.lesson .sheet select{width:100%}.lesson section{scroll-margin-top:185px}
+.lesson header,.lesson footer{font-size:12px;flex-wrap:wrap}.lesson section td,.lesson section th{font-size:13px;padding:5px}
+.cv main{padding:22px 17px;overflow-wrap:anywhere}.cv header:before{top:22px}.cv .row{flex-wrap:wrap}
+}
+@media(max-width:480px){.brand span{display:none}.links{gap:17px}.hero h1{font-size:29px}.group{gap:12px}.hero .go{padding:12px 15px}}
+@media print{.bar,.sheet{display:none!important}body{background:white}}
+.cv main[contenteditable]{white-space:normal} @media print{.cv main{font-family:Arial,"Noto Sans CJK SC",sans-serif}}
