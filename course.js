@@ -13,3 +13,12 @@ el('has').onchange=el('can').onchange=choice;choice()
 let count=0
 function simulate(){el('result').textContent='个人计数 '+count+'　/　剩余名额 '+(count?2:3)+'　/　'+(count===0?'尚未申请':count===1?'返回 0，预扣一份。':'返回 4，超限。已增加的计数没有撤回。');el('attempt').disabled=count>=2;el('attempt').textContent=['模拟第一次领取','再领一次','实验结束'][count]}
 el('attempt').onclick=()=>{count++;simulate()};el('reset').onclick=()=>{count=0;simulate()};simulate()
+
+function showReview(){
+ const id=location.hash.slice(1), target=document.getElementById(id)
+ if(!target || !target.matches('details[id^="q"]'))return
+ target.open=true
+ requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))
+}
+addEventListener('hashchange',showReview)
+addEventListener('load',showReview)
