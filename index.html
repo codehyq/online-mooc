@@ -17,10 +17,10 @@
 <div class="group"><a href="lesson2.html" class="go" id="read">开始第二课　→</a><a href="practice2.html">练习第二课　↗</a></div></article>
 <div class="grid">
 <a href="resume.html"><div class="eyebrow">简历　/　项目经历 ↗</div><h2>Java 全栈实习简历</h2><p>核对项目经历，编辑个人信息。</p></a>
-<a href="lesson.html"><div class="eyebrow">第一课　/　讲义 ↗</div><h2>优惠券领取与异步发放</h2><p>从领券按钮到 Redis 预扣与消息消费。</p></a>
+<a id="firstRead" href="lesson.html"><div class="eyebrow">第一课　/　讲义 ↗</div><h2>优惠券领取与异步发放</h2><p><span id="firstNote">对照两次查询，试试重复领取。</span></p></a>
 <a href="practice.html"><div class="eyebrow">第一课　/　模拟面试 ↗</div><h2>领券口述训练</h2><p id="count">33 道主问题与追问</p></a>
 <a href="sources.html"><div class="eyebrow">选题依据 ↗</div><h2>面经与技术资料</h2><p>查看第一课整理的面经和相关考点。</p></a>
 <a href="lesson2.html#p3"><div class="eyebrow">第二课　/　互动实验 ↗</div><h2>试试先满减还是先打折</h2><p>把 120 元改成 125 元，观察结果反转。</p></a>
 <a href="practice2.html"><div class="eyebrow">第二课　/　模拟面试 ↗</div><h2>结算口述训练</h2><p id="count2">24 道主问题与 24 道追问</p></a>
 </div><div class="bottom"><a href="lesson.html#p13">第一课闭卷练习 →</a><span>进度保存在当前浏览器</span><a href="lesson2.html#exam">第二课闭卷练习 →</a></div></main>
-<script>try{let n=+localStorage.mooc2read;if(n>1&&n<=10){let a=document.querySelector('#read');a.href='lesson2.html#p'+n;a.textContent='继续第二课 · 第 '+n+' 节 →'}for(let [k,i,total] of [['mooc1oral-v2','count',33],['mooc2oral-v1','count2',24]]){let m=Object.values(JSON.parse(localStorage[k]||'{}'));if(m.length)document.getElementById(i).textContent='已掌握 '+m.filter(v=>v==='ok').length+' / '+total+' 题，待复习 '+m.filter(v=>v==='retry').length+' 题。'}}catch{}</script></body></html>
+<script>try{let prev=+localStorage.moocRead;if(prev>1&&prev<=13){document.querySelector('#firstRead').href='lesson.html#p'+prev;document.querySelector('#firstNote').textContent='继续第一课 · 第 '+prev+' 节 →'}let n=+localStorage.mooc2read;if(n>1&&n<=10){let a=document.querySelector('#read');a.href='lesson2.html#p'+n;a.textContent='继续第二课 · 第 '+n+' 节 →'}for(let [k,i,total] of [['mooc1oral-v2','count',33],['mooc2oral-v1','count2',24]]){let m=Object.values(JSON.parse(localStorage[k]||'{}'));if(m.length)document.getElementById(i).textContent='已掌握 '+m.filter(v=>v==='ok').length+' / '+total+' 题，待复习 '+m.filter(v=>v==='retry').length+' 题。'}}catch{}</script></body></html>
