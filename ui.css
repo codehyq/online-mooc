@@ -54,3 +54,5 @@ body{margin:0;background:#f3f6f5;color:#123442;font-family:Arial,"Noto Sans SC",
 @media(max-width:480px){.brand span{display:none}.links{gap:17px}.hero h1{font-size:29px}.group{gap:12px}.hero .go{padding:12px 15px}}
 @media print{.bar,.sheet{display:none!important}body{background:white}}
 .cv main[contenteditable]{white-space:normal} @media print{.cv main{font-family:Arial,"Noto Sans CJK SC",sans-serif}}
+
+@media(max-width:660px){.bar .brand span{display:none}.bar .links{gap:clamp(8px,3vw,16px)}.bar .links a{font-size:clamp(12px,3.6vw,14px)}}
